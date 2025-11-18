@@ -180,7 +180,7 @@ QString PacketWidget::formatHexData(const QByteArray &data)
 
     for (int i = 0; i < data.size(); i += bytesPerLine) {
         // 偏移地址（16进制，8位）
-        hexStr += QString("%1  ").arg(i, 8, 16, QChar('0')).toUpper();
+        //hexStr += QString("%1  ").arg(i, 8, 16, QChar('0')).toUpper();
 
         // 16进制数据部分
         int lineEnd = qMin(i + bytesPerLine, data.size());
